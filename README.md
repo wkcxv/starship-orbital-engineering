@@ -29,21 +29,9 @@ The experience explores the following spacecraft sections:
 - Thermal protection
 - Raptor propulsion system
 
-## Project Structure
-
-The repository contains the source code, interface components and documentation associated with the project.
-
-## Documentation
-
-- [Overview](./docs/overview.md)
-- [Architecture](./docs/architecture.md)
-- [Propulsion](./docs/propulsion.md)
-- [Thermal Protection](./docs/thermal-protection.md)
-- [Specifications](./docs/specifications.md)
-
 ## Development
 
-This project is continuously evolving, with future improvements focused on interaction, visual refinement and technical content.
+This project is continuously evolving, with improvements focused on interaction, visual refinement and user experience.
 
 ---
 
