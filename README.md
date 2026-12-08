@@ -1,6 +1,5 @@
 
-# STARSHIP
-### Orbital Engineering
+# STARSHIP - Orbital Engineering
 
 An interactive digital experience inspired by SpaceX Starship.
 
